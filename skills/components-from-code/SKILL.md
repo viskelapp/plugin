@@ -40,7 +40,7 @@ Start with three or four of each group, the most used, unless the user sets the 
 2. `states`: one per situation the product shows (default, focus, field error, form error, submitting, success, empty). Each state contains the system's `ui-*` tags; plain wrappers for layout are fine when they are styled only with the system's variables. A component the system lacks is a missing family: port it first, or, when the time you have is used up, draw it with token-styled HTML and list it under Left open. A situation with no component in it (a loading line) goes in `copyRules`.
 3. `rules`: at most two do/don't pairs from how the product uses it. `copyRules`: the real wording conventions from the product's strings (error messages, button labels).
 4. Layouts and pages: `regions: [{name, behaviour}]`, the behaviour saying how the region changes per screen size. `patterns`: the patterns it is built from.
-5. A pattern write returns findings, not an image: read them and fix them until there are none. To see a state, open the pattern's page in the design system.
+5. A pattern write returns an image of every state in every theme, its render errors and its findings: look at the image, then fix the errors and findings until there are none.
 
 ## 5. Check
 
