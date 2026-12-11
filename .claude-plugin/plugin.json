@@ -1,7 +1,7 @@
 {
   "name": "viskel",
   "displayName": "Viskel",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Create and edit Viskel designs from Claude: boards, comments, sections, collections and claude.ai Design imports, over the Viskel MCP server with OAuth sign-in.",
   "author": {
     "name": "Viskel",
@@ -18,5 +18,5 @@
     "prototyping",
     "viskel"
   ],
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
