@@ -9,8 +9,6 @@ description: Import a claude.ai Design canvas (a Design artifact or its export f
 
 The source is a folder or artifact with `canvas.json` at its root (or under `project/`). Read `canvas.json`: it lists the boards (`.dc.html` files), their pages and positions.
 
-If `viskel` is on PATH (`command -v viskel`), its server is https://app.viskel.com (`VISKEL_URL`, else `server` in `~/.config/viskel/cli.json`) and the export is a local folder, `viskel import <exportDir> --name "<name>"` uploads it in one step; skip to step 4. Otherwise use `import_design` as below.
-
 ## 2. Collect the files
 
 Build the `files` list for `import_design`:

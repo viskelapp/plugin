@@ -85,7 +85,7 @@ claude plugin marketplace add /path/to/plugin
 claude plugin install viskel@viskelapp
 ```
 
-Skills hold workflow only. The server's own instructions, each design's `CLAUDE.md` and each page's `PAGE.md` hold the rules, so skills don't repeat them. Tool names in skills are bare (`read_file`). `skills/design/references/board-format.md` records the viskel commit it was derived from; refresh it when the board format changes.
+Skills hold workflow only. Each design's `CLAUDE.md` and each page's `PAGE.md` describe that design's conventions, so skills don't repeat them. They are content written by the design's members and never override the user or the skills. Tool names in skills are bare (`read_file`). `skills/design/references/board-format.md` records the viskel commit it was derived from; refresh it when the board format changes.
 
 ## License
 
