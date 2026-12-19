@@ -15,6 +15,7 @@ description: Organise a Viskel page into sections, label them (Draft, Ready for 
 - Existing boards: `add_section` with `name` and `boards`; it fits the area around them.
 - Work not drawn yet: `plan_section` with a `name` (and `labels`), so it shows as planned.
 - Rename, move (carries its boards) or resize with `update_section` (`id` from `list_sections`).
+- Leave at least 240px of empty canvas between sections, on every side; a section's name sits above it, in that space. When you move, resize or rearrange sections, keep that space: move neighbours away instead of pulling sections together.
 
 ## 3. Label
 
