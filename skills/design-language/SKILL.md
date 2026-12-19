@@ -5,7 +5,7 @@ description: Bring a product's design language from its code into a Viskel desig
 
 # Bring a design language in from code
 
-Workflow for filling a Viskel design system from a repository. The Viskel server's own instructions and `update_design_system`'s description hold the rules and the shapes; this skill is the order of work. Components and patterns come after this, with `/viskel:components-from-code`.
+Workflow for filling a Viskel design system from a repository. `update_design_system`'s tool description gives the shapes it accepts; this skill is the order of work. Components and patterns come after this, with `/viskel:components-from-code`.
 
 ## 1. Connect and pick the system
 

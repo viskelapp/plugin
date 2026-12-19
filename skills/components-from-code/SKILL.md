@@ -5,7 +5,7 @@ description: Port a product's components into a Viskel design system from its co
 
 # Bring in components and patterns from code
 
-Workflow for porting what a product is built from into a Viskel design system. The Viskel server's own instructions and `update_design_system`'s description hold the rules, the family file format and the pattern fields; this skill is the order of work. Tokens and the identity guide come first, with `/viskel:design-language`.
+Workflow for porting what a product is built from into a Viskel design system. `update_design_system`'s tool description gives the shapes it accepts, the family file format and the pattern fields; this skill is the order of work. Tokens and the identity guide come first, with `/viskel:design-language`.
 
 ## 1. Connect and check the system
 
