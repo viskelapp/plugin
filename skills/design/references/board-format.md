@@ -43,7 +43,7 @@ class Component extends DCLogic {
 
 ## data-props
 
-JSON in single quotes on the `text/x-dc` script; write a `'` inside it as `&#39;`. Each key is a prop: `{"editor": "text", "default": …}`. Its `default` is the prop's value unless a `<dc-import>` passes one. Keys starting with `$` are settings, not props (`$preview: {width, height}`). Invalid JSON is an error.
+JSON in single quotes on the `text/x-dc` script; escape a `'` inside it as the HTML numeric character reference for code point 39. Each key is a prop: `{"editor": "text", "default": …}`. Its `default` is the prop's value unless a `<dc-import>` passes one. Keys starting with `$` are board options, not props (`$preview: {width, height}`). Invalid JSON is an error.
 
 ## Holes: `{{path}}`
 
@@ -94,7 +94,7 @@ Events:
 ## Reuse: `<dc-import>` and `<x-import>`
 
 - `<dc-import name="Header" active-tab="{{tab}}"></dc-import>` renders another board as a component. `name` is the board's file name without `.dc.html`, from this page, the page's `parts/`, or another page. Attributes become camelCase props; children are passed as `children`. A name with no board is an error.
-- `<x-import component-from-global-scope="NS.Component" variant="primary">` renders a design-system React component. Use only namespaces the design's CLAUDE.md names; others are warned about.
+- `<x-import component-from-global-scope="NS.Component" variant="primary">` renders a design-system React component. Use only namespaces the design guide names; others are warned about.
 - `hint-*` attributes on either are ignored by the runtime.
 
 ## Assets and styles
@@ -109,7 +109,7 @@ Events:
 
 - Network URLs in `src`, `href`, `action`, `poster`, `data`, CSS `url()` or `@import`. The one exception is a Google Fonts stylesheet: `<link href="https://fonts.googleapis.com/css2?…">`.
 - `<iframe>`.
-- In board logic: ES module imports, network requests (the fetch API or XHR), runtime code evaluation (the eval function or the Function constructor), `.innerHTML =`, `.appendChild(`, and `window`/`document` key listeners.
+- In board logic: ES module imports, network requests (the fetch API or XHR), runtime code evaluation (the eval function or the Function constructor), assigning inner HTML, appending child nodes, and `window`/`document` key listeners.
 - Invalid `data-props` JSON; a `<dc-import>` naming a missing board; a board name used on two pages.
 
 And as warnings: no `<x-dc>` root, no `/runtime/dc-runtime.js`, a `{{…}}` that is not a plain path, an `<x-import>` namespace no design system provides, and a board that switches three or more whole screens on one state key with `<sc-if>`.
