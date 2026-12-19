@@ -9,9 +9,9 @@ Design on the [Viskel](https://app.viskel.com) canvas from Claude. The plugin co
 
 An existing account on https://app.viskel.com. Signing in through Claude never creates an account; ask a workspace owner for an invitation.
 
-## Install
+## Getting started
 
-Install Viskel from the Claude plugin directory (claude.ai: Customize > Plugins; Claude Code: the plugin directory). Sign in to Viskel when the connector asks. On Team/Enterprise, an Owner must add it.
+Add Viskel from the Claude plugin directory (claude.ai: Customize > Plugins; Claude Code: the plugin directory). Sign in to Viskel when the connector asks. On Team/Enterprise, an Owner must add it.
 
 ## Signing in and out
 
