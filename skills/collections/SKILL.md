@@ -7,7 +7,7 @@ description: Create or extend a Viskel collection, a set of self-contained HTML 
 
 ## 1. Open or create
 
-- Existing: `get_collection` (`collection` key or title) for its settings and tree of folders and artifacts.
+- Existing: `get_collection` (`collection` key or title) for its details and tree of folders and artifacts.
 - New: `create_collection` with a short `name`, a `title`, a `description` that says who reads it and what for (it seeds COLLECTION.md), and a `look`:
   - `kit`: the Viskel style (default). Good for docs and reports.
   - `own`: each artifact brings its own styles. For pages with a strong look of their own.

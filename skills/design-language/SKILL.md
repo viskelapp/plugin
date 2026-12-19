@@ -5,11 +5,11 @@ description: Bring a product's design language from its code into a Viskel desig
 
 # Bring a design language in from code
 
-Workflow for filling a Viskel design system from a repository. `update_design_system`'s tool description gives the shapes it accepts; this skill is the order of work. Components and patterns come after this, with `/viskel:components-from-code`.
+Workflow for filling a Viskel design system from a repository. `update_design_system`'s tool description gives the shapes it accepts; this skill is the order of work. Components and patterns come after this, with the `components-from-code` skill.
 
 ## 1. Connect and pick the system
 
-1. Call `list_design_systems`. If the Viskel tools are missing or answer with an auth error, sign in as `/viskel:design` step 1 says.
+1. Call `list_design_systems`. If the Viskel tools are missing or answer with an auth error, sign in as step 1 of the `design` skill says.
 2. Use the system the user named. If there is none, create it with `update_design_system` path `starter`, `system` its name and patch `{title, description}` (no choices: the repo sets the look). Ignore its hint to send `starter` again with choices: the import fills the tokens. Use the space the user named, else the current one, and say which in the report.
 3. `get_design_system(system)`, then `get_design_system(system, "checklist")`. Before each write, read what it changes (`tokens.<category>` after the import, the identity section before its write), so you send the shapes it takes.
 
@@ -53,4 +53,4 @@ End with a short report to the user:
 - **Found:** each value you set and where it came from (file:line or a usage count).
 - **Guessed:** each value the repo does not define and why you chose it.
 - **Deviations:** places where the code breaks its own rules.
-- **Next:** components with `/viskel:components-from-code`, then publish.
+- **Next:** components with the `components-from-code` skill, then publish.

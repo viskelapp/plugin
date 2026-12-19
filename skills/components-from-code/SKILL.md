@@ -5,12 +5,12 @@ description: Port a product's components into a Viskel design system from its co
 
 # Bring in components and patterns from code
 
-Workflow for porting what a product is built from into a Viskel design system. `update_design_system`'s tool description gives the shapes it accepts, the family file format and the pattern fields; this skill is the order of work. Tokens and the identity guide come first, with `/viskel:design-language`.
+Workflow for porting what a product is built from into a Viskel design system. `update_design_system`'s tool description gives the shapes it accepts, the family file format and the pattern fields; this skill is the order of work. Tokens and the identity guide come first, with the `design-language` skill.
 
 ## 1. Connect and check the system
 
-1. Call `list_design_systems` and pick the system the user named. If the Viskel tools are missing or answer with an auth error, sign in as `/viskel:design` step 1 says.
-2. `get_design_system(system, "checklist")`. If tokens, identity or `components.base` are not done, run `/viskel:design-language` first: components are styled only from the system's tokens.
+1. Call `list_design_systems` and pick the system the user named. If the Viskel tools are missing or answer with an auth error, sign in as step 1 of the `design` skill says.
+2. `get_design_system(system, "checklist")`. If tokens, identity or `components.base` are not done, run the `design-language` skill first: components are styled only from the system's tokens.
 3. Read `get_design_system(system)`, `components` and `patterns` so you know what exists and do not port it twice. The `patterns` section also lists the fields a pattern takes.
 
 ## 2. Inventory
