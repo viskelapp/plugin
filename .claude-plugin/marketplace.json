@@ -1,8 +1,7 @@
 {
   "name": "viskelapp",
   "owner": {
-    "name": "Viskel",
-    "url": "https://app.viskel.com"
+    "name": "Viskel"
   },
   "metadata": {
     "description": "The Viskel plugin for Claude: design on the Viskel canvas from Claude Code and claude.ai."

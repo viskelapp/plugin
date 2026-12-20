@@ -33,4 +33,4 @@ Decide what is one artifact and what is several, then show the user the folders 
 
 ## 5. Finish
 
-`get_collection` once more, then give the user the tree with one line per artifact. When you know the space slug (`list_designs` with that `space` returns it as `space.slug` on each design), add the link `https://app.viskel.com/<space>/collections/<key>`; otherwise give the collection key and title without a link.
+`get_collection` once more, then give the user the tree with one line per artifact. Give the collection key and title so the user can open it in Viskel.
