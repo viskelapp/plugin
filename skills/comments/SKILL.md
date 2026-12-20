@@ -9,12 +9,12 @@ description: Work through review comments on a Viskel design. Use when the user 
 
 `list_comments` for the design (add `page` and `board` to narrow it to one board). Each thread says what it is on in `at`; element comments carry the file, the current line and a snippet. `people` is who can be mentioned.
 
-Check each board thread against the board as it is now before you sort it:
+Check each thread against the design as it is now before you sort it:
 
-- `boardMissing` or `pageMissing`: what the comment was on is gone. Skip the thread.
+- `boardMissing` (board or artifact threads) or `pageMissing` (canvas threads): what the comment was on is gone. Skip the thread.
 - `elementMissing: true`: the element the comment was on is gone or changed. Its `element` line and snippet, if any, are only a guess. Read the board and find what the comment meant before you edit.
 - `version.changedSince: true`: the board was edited after the comment was written, `version.editsSince` times, by `version.editedBy` (names; "Name via <client>" is an agent working for that person, maybe an earlier run of yours). Read the board first: the fix may already be in.
-- No `version` (plans without version history, canvas and artifact threads, older comments): you can't tell what changed, so read the board before you edit, as in step 2.
+- No `version` (plans without version history, artifact threads, older comments): you can't tell what changed, so read the board or artifact before you edit, as in step 2.
 
 If the board already does what the comment asks, don't edit it again. `reply_comment` that it is done (and by whom, if `editedBy` says so), and resolve the thread when it is fully answered.
 
